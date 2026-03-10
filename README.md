@@ -87,7 +87,7 @@ pip install torch torchvision
 
 1. Clone the repository:
 ```bash
-git clone https://github.com/your-username/cnn-cifar10.git
+[git clone https://github.com/your-username/cnn-cifar10.git](https://github.com/MohsinAzad32/CNN-image-claasification-with-CIFAR10-Dataset.git)
 cd cnn-cifar10
 ```
 
